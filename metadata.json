@@ -1,0 +1,6 @@
+{
+  "name": "Solusi Soal AI",
+  "description": "Aplikasi pintar untuk menjawab soal pelajaran lewat foto. Cukup ambil gambar soal, langsung keluar solusi lengkap dan akurat!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
